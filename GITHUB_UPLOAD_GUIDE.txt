@@ -1,0 +1,16 @@
+# Upload Manara-Next to GitHub
+
+1. Open https://github.com/boudhassib-lang/Manara-Next
+2. On the `main` branch, choose **Add file → Upload files**.
+3. Extract this ZIP on your phone/computer first. Upload the *contents* of the `Manara-Next` folder, not the ZIP itself.
+4. Keep the folder structure exactly as provided (`styles/`, `src/`, `assets/`, `docs/`).
+5. Commit message: `feat: add Manara editorial foundation`
+6. Choose **Commit directly to the main branch** for this first upload (the repository is empty).
+7. Open `index.html` in the repository to confirm it exists.
+
+To preview:
+- Easiest: use GitHub Pages after upload: Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save.
+- Wait for deployment, then open the published Pages URL.
+- Or run a local static server from the extracted folder: `python -m http.server 8080`.
+
+Do not upload the ZIP as a single file. GitHub needs the extracted source tree.

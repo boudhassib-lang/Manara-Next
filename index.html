@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a17">
+  <meta name="description" content="Manara — a living atlas of thought. Discover literature, philosophy, art and ideas.">
+  <title>Manara — A living atlas of thought</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/app.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Manara home">
+      <span class="brand-mark">م</span><span class="brand-name">manara<span class="brand-period">.</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home" data-i18n="nav.home">Home</a>
+      <a class="nav-link" href="#discover" data-i18n="nav.discover">Discover</a>
+      <a class="nav-link" href="#library" data-i18n="nav.library">My library</a>
+      <a class="nav-link" href="#journal" data-i18n="nav.journal">Journal</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-button" id="soundToggle" aria-label="Toggle ambient sound" title="Ambient sound"><span class="sound-glyph">♫</span></button>
+      <button class="language-button" id="languageToggle" aria-label="Change language">EN <span>⌄</span></button>
+      <button class="menu-button" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-image" role="img" aria-label="Sunlit, quiet library interior"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="hero.eyebrow">A PLACE FOR THE CURIOUS</span></p>
+        <h1 id="heroTitle" data-i18n="hero.title">Stay a little.<br><em>Find something.</em></h1>
+        <p class="hero-copy" data-i18n="hero.copy">A living atlas of literature, philosophy, art and the ideas that make us feel more human.</p>
+        <a class="button button-light" href="#discover"><span data-i18n="hero.cta">Wander through</span><span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-caption"><span>01 / 04</span><span data-i18n="hero.caption">THE ART OF PAYING ATTENTION</span></div>
+      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="intro-section section-wrap">
+      <div class="section-kicker">01 — THE MANARA JOURNAL</div>
+      <div class="intro-grid">
+        <h2 data-i18n="intro.title">A quieter corner<br>of the internet.</h2>
+        <div class="intro-text">
+          <p data-i18n="intro.copy">Not another feed asking for your attention. A thoughtful space to follow a thread, discover an unfamiliar voice, and leave with an idea worth carrying.</p>
+          <a class="text-link" href="#discover"><span data-i18n="intro.link">Explore the collection</span> <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-section">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><div class="section-kicker">02 — A MOMENT TO KEEP</div><h2 data-i18n="featured.heading">Today's field note</h2></div>
+          <span class="date-label" id="todayDate"></span>
+        </div>
+        <article class="field-note">
+          <div class="note-art" aria-hidden="true">
+            <div class="note-art-sun"></div><div class="note-art-horizon"></div>
+            <span class="note-art-word">慢</span>
+            <span class="note-art-caption">SLOW DOWN / LOOK CLOSER</span>
+          </div>
+          <div class="note-body">
+            <span class="tag" data-i18n="featured.tag">A MANARA FIELD NOTE</span>
+            <h3 data-i18n="featured.title">The things that stay<br>are rarely in a hurry.</h3>
+            <p data-i18n="featured.copy">Give an ordinary moment the dignity of your full attention. The world is full of quiet doors; most open when you stop rushing past them.</p>
+            <div class="note-footer"><span data-i18n="featured.credit">An original Manara reflection</span><button class="save-button" data-save="field-note" aria-label="Save field note">♡ <span data-i18n="actions.save">Save</span></button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="discover-section section-wrap" id="discover">
+      <div class="section-heading">
+        <div><div class="section-kicker">03 — FOLLOW YOUR CURIOSITY</div><h2 data-i18n="discover.heading">Open a new door</h2></div>
+        <p class="heading-aside" data-i18n="discover.subheading">Small paths into larger worlds.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter collections" id="filters">
+        <button class="filter-chip selected" data-filter="all" data-i18n="filters.all">All paths</button>
+        <button class="filter-chip" data-filter="literature" data-i18n="filters.literature">Literature</button>
+        <button class="filter-chip" data-filter="philosophy" data-i18n="filters.philosophy">Philosophy</button>
+        <button class="filter-chip" data-filter="art" data-i18n="filters.art">Art & culture</button>
+        <button class="filter-chip" data-filter="slow" data-i18n="filters.slow">Slow living</button>
+      </div>
+      <div class="collection-grid" id="collectionGrid"></div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-backdrop"></div>
+      <div class="quote-inner">
+        <span class="quote-mark">“</span>
+        <p data-i18n="quote.text">Attention is the beginning of devotion.</p>
+        <span class="quote-source">— Mary Oliver, <i>Upstream</i></span>
+        <span class="quote-note">A READING THREAD · 04</span>
+      </div>
+    </section>
+
+    <section class="library-section section-wrap" id="library">
+      <div class="section-heading">
+        <div><div class="section-kicker">04 — YOUR PRIVATE CORNER</div><h2 data-i18n="library.heading">Things you keep</h2></div>
+        <span class="count-label" id="savedCount">0 SAVED</span>
+      </div>
+      <div class="library-empty" id="libraryEmpty">
+        <span class="empty-symbol">✳</span><h3 data-i18n="library.emptyTitle">Make room for what moves you.</h3>
+        <p data-i18n="library.emptyCopy">Save a field note or a collection and it will find a home here.</p>
+        <a class="text-link" href="#discover"><span data-i18n="library.emptyLink">Find something to keep</span> ↗</a>
+      </div>
+      <div class="saved-grid" id="savedGrid"></div>
+    </section>
+
+    <section class="journal-section" id="journal">
+      <div class="journal-image"></div>
+      <div class="journal-panel">
+        <div class="section-kicker">05 — A SPACE OF YOUR OWN</div>
+        <h2 data-i18n="journal.heading">Let the thought<br><em>become yours.</em></h2>
+        <p data-i18n="journal.copy">A private page for fragments, questions, passing thoughts and things you don't want to forget.</p>
+        <label class="journal-label" for="journalInput" data-i18n="journal.label">A thought to leave here</label>
+        <textarea id="journalInput" rows="3" maxlength="1200" placeholder="What has been on your mind?"></textarea>
+        <div class="journal-controls"><span id="journalStatus" aria-live="polite" data-i18n="journal.private">Private on this device</span><button class="button button-dark" id="saveJournal"><span data-i18n="journal.save">Keep this thought</span> ↗</button></div>
+        <div class="journal-entries" id="journalEntries"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">م</span><span class="brand-name">manara<span class="brand-period">.</span></span></a>
+    <p data-i18n="footer.line">A little light for the inquiring mind.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> MANARA</span><span>MADE FOR SLOWER CURIOSITY</span><a href="#home">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal" id="collectionModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close-modal aria-label="Close">×</button>
+      <div class="modal-cover" id="modalCover"></div>
+      <div class="modal-content"><span class="tag" id="modalTag"></span><h2 id="modalTitle"></h2><p id="modalDescription"></p><div class="modal-reading" id="modalReading"></div><button class="button button-dark" id="modalSave">♡ Save to my library</button></div>
+    </article>
+  </div>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

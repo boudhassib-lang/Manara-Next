@@ -1,0 +1,17 @@
+{
+  "name": "Manara — A living atlas of thought",
+  "short_name": "Manara",
+  "description": "A thoughtful space for literature, philosophy, art and ideas.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1eee6",
+  "theme_color": "#111a17",
+  "icons": [
+    {
+      "src": "assets/mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

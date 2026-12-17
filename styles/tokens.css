@@ -1,0 +1,6 @@
+:root{
+ --ink:#18221e;--ink-soft:#53615a;--forest:#1e332b;--forest-deep:#111a17;--paper:#f1eee6;--paper-light:#f8f6f0;--sand:#d8d0c1;--copper:#b67b55;--sage:#a7b3a1;--line:rgba(24,34,30,.16);
+ --display:"Playfair Display",Georgia,serif;--body:"DM Sans",Arial,sans-serif;--arabic:"Amiri",serif;
+ --page: min(1240px, calc(100% - 9vw));--ease:cubic-bezier(.2,.75,.25,1);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}button,a,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}::selection{background:#c7a88a;color:#17221d}
